@@ -10,6 +10,7 @@ It demonstrates how Hadoop’s distributed storage can be used for peer coordina
 - [System Architecture](#system-architecture)
 - [System Flows](#system-flows)
 - [Design Details](#design-details)
+- [Screenshots](#screenshots)
 - [How to Run](#how-to-run)
 - [Technologies Used](#technologies-used)
 - [License](#license)
@@ -87,6 +88,22 @@ Other clients can read these files to find online peers and connect directly —
 - Acts as distributed coordination storage.
 - Each client’s data stored as a text file in `/user_data`.
 - Concurrent reads are supported, and HDFS handles replication automatically.
+
+---
+
+## 🖼️ Screenshots
+
+### Login Screen
+![Client Registration](https://github.com/user-attachments/assets/97987201-cdc6-42d9-88dc-8405763d4b64)
+
+### Active Clients
+![Heartbeat Screen](https://github.com/user-attachments/assets/fe637127-4fdf-4ad7-9ee8-f3fe6772d76b)
+
+### Request Chat
+![Chat Request](https://github.com/user-attachments/assets/1bc004da-8848-450b-8f8c-9a79c3e5672e)
+
+### Chat Window
+![Client Chat Communication](https://github.com/user-attachments/assets/4d04a0b5-7b12-449f-8769-8112425957c8)
 
 ---
 
